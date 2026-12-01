@@ -1,0 +1,23 @@
+# robots.txt for concretedeliveryhouston.com
+# Jerson's Concrete / Jerson's Ready Mix Concrete Delivery
+#
+# ---------------------------------------------------------------------------
+# DELIBERATELY MINIMAL - DO NOT ADD CRAWLER RULES HERE
+#
+# Cloudflare's Bot Preference Sync generates the crawler rules for this domain
+# automatically, from the Search / Agent / Training policies set in the
+# Cloudflare dashboard. It PREPENDS that generated block above this file, and
+# the two are served together as one response.
+#
+# So the AI-training opt-out, the Content-Signal line and the wildcard
+# "Allow: /" all come from Cloudflare. They are already handled.
+#
+# Adding User-agent rules here would create a second, competing set of
+# directives for the same crawlers. Change crawler policy in the Cloudflare
+# dashboard instead:  Security -> Settings -> Bot traffic
+#
+# The only thing Cloudflare's generated block does not include is the sitemap
+# location. That is the single reason this file exists.
+# ---------------------------------------------------------------------------
+
+Sitemap: https://concretedeliveryhouston.com/sitemap.xml
