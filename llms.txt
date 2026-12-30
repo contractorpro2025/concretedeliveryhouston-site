@@ -14,6 +14,7 @@ How delivery works: mixer trucks load at the batch plant nearest the customer's 
 ## Services
 - [Concrete Delivery](https://concretedeliveryhouston.com/concrete-delivery/): On-time concrete delivery for residential, contractor and commercial jobs across the Houston area. 3 cubic yard minimum per delivery.
 - [Ready Mix Concrete](https://concretedeliveryhouston.com/ready-mix-concrete/): Fresh ready mix concrete mixed for the job and delivered ready to pour.
+- [Concrete Mix Designs and PSI Options](https://concretedeliveryhouston.com/concrete-mix-designs/): PSI strength options, slump, fiber reinforcement and chemical admixtures, and how to specify an order.
 - [Ready Mix Concrete in Pasadena, TX](https://concretedeliveryhouston.com/ready-mix-pasadena-tx/): Ready mix concrete delivery for Pasadena and the surrounding area.
 - [Request Pricing](https://concretedeliveryhouston.com/request-pricing/): Send your job details for a concrete delivery price and availability.
 
