@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="lcTitle lcDesc" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+  <title id="lcTitle">Ready mix concrete delivery from the Crosby batch plant to Liberty County, Texas</title>
+  <desc id="lcDesc">Schematic of the US-90 corridor showing Houston, the Crosby batch plant, Dayton and Liberty. The Crosby plant is 20 miles and about 25 minutes from Liberty, and sits roughly halfway between Houston and Liberty. Branches run north to Daisetta and Hull and south to Mont Belvieu.</desc>
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F6F4F0"/>
+    </linearGradient>
+    <marker id="arw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1B2A4A"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="700" fill="url(#sky)"/>
+  <rect x="0.5" y="0.5" width="1199" height="699" fill="none" stroke="#C3C3BD" stroke-width="1"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#1B2A4A"/>
+
+  <!-- ======================= header ======================= -->
+  <text x="48" y="62" font-size="30" font-weight="700" fill="#1B2A4A" letter-spacing="-0.4">Ready Mix Concrete Delivery to Liberty County</text>
+  <text x="48" y="92" font-size="16.5" fill="#55606f">We load at the batch plant nearest your job site &#8212; not from one fixed yard across the metro.</text>
+
+  <!-- ======================= corridor ======================= -->
+  <text x="48" y="152" font-size="12.5" font-weight="700" fill="#6a7280" letter-spacing="1.6">THE US&#8211;90 CORRIDOR</text>
+  <line x1="48" y1="163" x2="1152" y2="163" stroke="#D7D7D2" stroke-width="1"/>
+
+  <!-- highlight arc: plant to Liberty -->
+  <path d="M470 272 C 560 196, 870 196, 960 272" fill="none" stroke="#C8202F" stroke-width="2.4" stroke-dasharray="7 5"/>
+  <rect x="612" y="196" width="206" height="46" rx="6" fill="#C8202F"/>
+  <text x="715" y="217" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">20 miles &#183; 25 minutes</text>
+  <text x="715" y="234" font-size="12" fill="#FFFFFF" text-anchor="middle" opacity="0.92">Crosby plant to Liberty via US&#8211;90</text>
+
+  <!-- the road -->
+  <line x1="120" y1="320" x2="1010" y2="320" stroke="#1B2A4A" stroke-width="9" stroke-linecap="round"/>
+  <line x1="120" y1="320" x2="1010" y2="320" stroke="#F2B233" stroke-width="2" stroke-dasharray="12 12"/>
+
+  <!-- US 90 shield -->
+  <g transform="translate(205,358)">
+    <rect x="-27" y="-17" width="54" height="34" rx="5" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="2"/>
+    <text x="0" y="-2" font-size="8.5" font-weight="700" fill="#1B2A4A" text-anchor="middle">US</text>
+    <text x="0" y="11" font-size="14" font-weight="700" fill="#1B2A4A" text-anchor="middle">90</text>
+  </g>
+
+  <!-- branch: north to Daisetta / Hull -->
+  <path d="M960 320 L 1040 232" fill="none" stroke="#1B2A4A" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="6 6"/>
+  <circle cx="1040" cy="232" r="7" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="3"/>
+  <text x="1056" y="228" font-size="15" font-weight="600" fill="#1B2A4A">Daisetta</text>
+  <text x="1056" y="246" font-size="13" fill="#6a7280">&#38; Hull</text>
+
+  <!-- branch: south to Mont Belvieu -->
+  <path d="M812 320 L 880 424" fill="none" stroke="#1B2A4A" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="6 6"/>
+  <circle cx="880" cy="424" r="7" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="3"/>
+  <text x="896" y="429" font-size="15" font-weight="600" fill="#1B2A4A">Mont Belvieu</text>
+
+  <!-- stop: Houston -->
+  <circle cx="120" cy="320" r="10" fill="#FFFFFF" stroke="#6a7280" stroke-width="3"/>
+  <text x="120" y="366" font-size="16" font-weight="600" fill="#6a7280" text-anchor="middle">Houston</text>
+
+  <!-- stop: CROSBY PLANT -->
+  <g>
+    <circle cx="470" cy="320" r="25" fill="#F2B233" opacity="0.28"/>
+    <circle cx="470" cy="320" r="15" fill="#F2B233" stroke="#1B2A4A" stroke-width="3.5"/>
+    <!-- simple batch-plant glyph -->
+    <path d="M463 314 h14 l-7 11 z" fill="#1B2A4A"/>
+    <rect x="455" y="371" width="152" height="24" rx="4" fill="#1B2A4A" transform="translate(-76,0)"/>
+    <text x="470" y="388" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.6">BATCH PLANT</text>
+    <text x="470" y="415" font-size="17" font-weight="700" fill="#1B2A4A" text-anchor="middle">Crosby, TX</text>
+  </g>
+
+  <!-- stop: Dayton -->
+  <circle cx="760" cy="320" r="11" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="3.5"/>
+  <text x="760" y="366" font-size="17" font-weight="700" fill="#1B2A4A" text-anchor="middle">Dayton</text>
+
+  <!-- stop: Liberty -->
+  <circle cx="960" cy="320" r="13" fill="#C8202F" stroke="#1B2A4A" stroke-width="3.5"/>
+  <text x="960" y="368" font-size="18" font-weight="700" fill="#1B2A4A" text-anchor="middle">Liberty</text>
+  <text x="960" y="386" font-size="12.5" fill="#6a7280" text-anchor="middle">county seat</text>
+
+  <!-- segment distances -->
+  <g font-size="13.5" fill="#55606f" text-anchor="middle">
+    <line x1="140" y1="291" x2="450" y2="291" stroke="#C3C3BD" stroke-width="1" marker-start="url(#arw)" marker-end="url(#arw)"/>
+    <text x="295" y="284">23 mi &#183; 32 min</text>
+    <line x1="492" y1="291" x2="740" y2="291" stroke="#C3C3BD" stroke-width="1" marker-start="url(#arw)" marker-end="url(#arw)"/>
+    <text x="616" y="284">about 14 mi</text>
+    <line x1="780" y1="291" x2="942" y2="291" stroke="#C3C3BD" stroke-width="1" marker-start="url(#arw)" marker-end="url(#arw)"/>
+    <text x="861" y="284">6 mi &#183; 6 min</text>
+  </g>
+
+  <!-- ======================= fact panel ======================= -->
+  <text x="48" y="492" font-size="12.5" font-weight="700" fill="#6a7280" letter-spacing="1.6">WHY THE MIX ARRIVES FRESH</text>
+  <line x1="48" y1="503" x2="1152" y2="503" stroke="#D7D7D2" stroke-width="1"/>
+
+  <g>
+    <rect x="48" y="523" width="262" height="112" rx="6" fill="#FFFFFF" stroke="#C3C3BD" stroke-width="1"/>
+    <rect x="48" y="523" width="262" height="4" rx="2" fill="#C8202F"/>
+    <text x="68" y="562" font-size="25" font-weight="700" fill="#1B2A4A">25 min</text>
+    <text x="68" y="588" font-size="13.5" fill="#55606f">From the Crosby plant to a</text>
+    <text x="68" y="607" font-size="13.5" fill="#55606f">Liberty job site on US&#8211;90.</text>
+  </g>
+  <g>
+    <rect x="329" y="523" width="262" height="112" rx="6" fill="#FFFFFF" stroke="#C3C3BD" stroke-width="1"/>
+    <rect x="329" y="523" width="262" height="4" rx="2" fill="#F2B233"/>
+    <text x="349" y="562" font-size="25" font-weight="700" fill="#1B2A4A">Halfway</text>
+    <text x="349" y="588" font-size="13.5" fill="#55606f">Crosby sits midway between</text>
+    <text x="349" y="607" font-size="13.5" fill="#55606f">Houston and Liberty.</text>
+  </g>
+  <g>
+    <rect x="610" y="523" width="262" height="112" rx="6" fill="#FFFFFF" stroke="#C3C3BD" stroke-width="1"/>
+    <rect x="610" y="523" width="262" height="4" rx="2" fill="#1B2A4A"/>
+    <text x="630" y="562" font-size="25" font-weight="700" fill="#1B2A4A">3 cu yd</text>
+    <text x="630" y="588" font-size="13.5" fill="#55606f">Minimum order per</text>
+    <text x="630" y="607" font-size="13.5" fill="#55606f">delivery.</text>
+  </g>
+  <g>
+    <rect x="891" y="523" width="261" height="112" rx="6" fill="#FFFFFF" stroke="#C3C3BD" stroke-width="1"/>
+    <rect x="891" y="523" width="261" height="4" rx="2" fill="#1B2A4A"/>
+    <text x="911" y="562" font-size="25" font-weight="700" fill="#1B2A4A">To spec</text>
+    <text x="911" y="588" font-size="13.5" fill="#55606f">PSI, slump, fiber and</text>
+    <text x="911" y="607" font-size="13.5" fill="#55606f">admixtures batched to order.</text>
+  </g>
+
+  <!-- ======================= footer ======================= -->
+  <text x="48" y="668" font-size="12.5" fill="#6a7280">Also serving Ames, Hardin, Dayton Lakes and Raywood. Schematic; distances approximate, via US&#8211;90.</text>
+  <text x="1152" y="668" font-size="12.5" font-weight="600" fill="#1B2A4A" text-anchor="end">concretedeliveryhouston.com &#183; 346-654-1462</text>
+</svg>
